@@ -10,6 +10,9 @@ Caps layer & Tab apps: [Rules PDF](docs/assets/caps-layer.pdf)  ·  [Trainer gam
 ## Tools
 
 - [AgentBoard](http://localhost:8787)
+- [ToDo 26](https://itu-tid.github.io/todo-26/)
+
+
 
 ## Teaching
 
@@ -188,7 +191,7 @@ FAQ:
 
 ### Volleyball
 - [Amager Volley](https://www.amagervolley.dk/dl/hjem). [Club FB](https://www.facebook.com/groups/6035564066).  
-- H3: [FB](https://www.facebook.com/groups/929115003800969) [Ranking](https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Pulje-Stilling.aspx?PuljeId=3792) [Games](https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Hold-Kampprogram.aspx?HoldId=26875)
+- H4: [FB](https://www.facebook.com/groups/929115003800969) , [Ranking](https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Pulje-Stilling.aspx?PuljeId=4138), [Games](https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Hold-Kampprogram.aspx?HoldId=26875)
 - [Alternative Stævner](https://svbk.dk/turnering/alternative-staevner/staevnedatoer) 
 
 Reddit threads: [recycling stations](https://www.reddit.com/r/copenhagen/comments/1cf1h1r/does_copenhagen_have_a_recycling_center_where_i/)  [handyman-finding-apps](https://www.reddit.com/r/copenhagen/comments/13tcnlg/assembling_furniture_service/) 

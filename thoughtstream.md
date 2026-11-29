@@ -1,4 +1,20 @@
 
+A fire upon the deep. The solution against superintelligence is to start array from it in places where it can not go. Though on retry this might be hard
+
+
+Nov 14
+
+We always kept talking about the importance of reading code and about how we should be teaching it... now there's no more delaying I guess.
+
+My father used to program on paper. He was a *programmer analyst*. Then he had *operators* that would type the program for him. His time was "too important" to be wasted typing. 
+
+
+
+Nov 12
+
+In China, when somebody becomes too powerful, the government takes care of them. In the US, it's the same. After a lot of time, we will find out that it was the CIA that took down Huang in order to help Anthropic and OpenAI. 
+
+
 
 Nov 8
 
