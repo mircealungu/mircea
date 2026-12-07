@@ -26,6 +26,13 @@ My default answer is no for supervisions where you work for a company. I make an
 - There is a clear research question that is relevant and publishable in one of the software engineering or human-computer interaction conferences; and if the work turns out well, the company is ok with publishing the research (evidently after anonymization of any relevant data)
 - Before we start, you put me in contact with the person at the company who decides on the problem (e.g. CTO, head of engineering, or the team lead who owns it). I want a short conversation with them about why the company cares about the problem and how the collaboration could continue beyond your thesis. I've done "work" in the past for some middle manager that had some idea, and then a student spent a whole thesis on it, only to find out in the end that it wasn't that important after all. 
 
+### Individual vs. Group Projects
+
+I encourage you to find at least one other colleague to work with. Working with somebody else has multiple benefits, including the fact that you can take on a more meaningful problem than when you work alone. 
+
+I've had groups of four do research projects together and it worked out quite nice. More than that it's too much.
+
+
 ### Thesis Examples
 
  If you're curious about how a thesis with me might look like, you can find several past [Thesis-Examples](notes/Thesis-Examples.md). 
