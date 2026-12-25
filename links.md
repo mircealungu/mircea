@@ -6,6 +6,9 @@
 
 Caps layer & Tab apps: [Rules PDF](docs/assets/caps-layer.pdf)  ·  [Trainer game](https://claude.ai/artifact/T2RH3yxKLymoXV2Gzw6trp) 
 
+[TIM](https://pladaria.github.io/js-temim/)
+
+
 
 ## Tools
 
